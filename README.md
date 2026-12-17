@@ -66,9 +66,9 @@ I am a Computer Science student passionate about building modern, responsive, an
 ### 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muhammadyasir77)
-
+[![Linkedin](https://img.shields.io/badge/Linkedin-181717?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadyasir-dev/)
 <!-- Add your LinkedIn profile URL here -->
-https://www.linkedin.com/in/muhammadyasir-dev/
+
 ---
 
 ⭐ Thanks for visiting my profile
