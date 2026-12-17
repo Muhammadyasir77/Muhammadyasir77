@@ -1,74 +1,98 @@
-# Hi, I'm Muhammad Yasir 👋
+\<!-- ==================== HEADER ==================== -->
 
-### Full Stack Web Developer | Computer Science Student
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Muhammad%20Yasir&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=200\&section=header\&text=Muhammad%20Yasir\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&desc=Full%20Stack%20Web%20Developer\&descAlignY=58\&descSize=18)" width="100%" />
+\</p>
 
-I am a Computer Science student passionate about building modern, responsive, and user-friendly web applications. I enjoy working with frontend and backend technologies and continuously improving my software development skills.
+\<h3 align="center">
+&#x20; Building Modern Web Applications 🚀
+\</h3>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Always+Learning+and+Building)" alt="Typing SVG" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Muhammadyasir77](https://github.com/Muhammadyasir77)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-MuhammadYasir-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-MuhammadYasir-181717?style=flat\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/muhammadyasir-dev/](https://www.linkedin.com/in/muhammadyasir-dev/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### 🚀 About Me
+## 👨‍💻 About Me
+
+I am a Computer Science student focused on **Full Stack Web Development** and building reliable, user-focused software.
+
+I enjoy developing modern web applications, from responsive user interfaces to RESTful APIs and database integration. I am continuously learning new technologies and improving my problem-solving and software development skills.
 
 - 🎓 Computer Science Student
-- 💻 Interested in Full Stack Web Development
-- 🌱 Currently exploring Next.js and modern web technologies
-- 🔭 Building practical projects to improve my development skills
-- 🎯 Focused on writing clean, maintainable, and scalable code
+- 💻 Focused on Full Stack Web Development
+- 🌱 Currently deepening my knowledge of Next.js and PostgreSQL
+- 🔭 Building practical projects and exploring modern technologies
+- 🎯 Interested in clean code, scalable architecture, and real-world problem-solving
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Frontend**
+**Frontend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,bootstrap\&theme=dark)" />
+\</p>
 
-**Backend & Database**
+**Backend Development & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres\&theme=dark)" />
+\</p>
 
-**Tools**
+**Tools & Technologies**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode\&theme=dark)" />
+\</p>
 
 ---
 
-### 📌 Featured Projects
+## 🚀 Featured Project
 
-**ShopSphere – Full Stack E-Commerce Application**
+### 🛒 ShopSphere — Full Stack E-Commerce Application
 
-- Developed using React, Node.js, Express.js, and MongoDB.
-- Includes customer and admin interfaces.
-- Features product management, authentication, cart, and order management.
+A full-stack e-commerce application featuring separate customer and admin interfaces, with product, user, and order management.
 
-🔗 [Live Demo](https://shopsphere-frontend-six-mu.vercel.app) | [Source Code](https://github.com/Muhammadyasir77/ShopSphere)
+**Key Features**
 
----
+- Customer and admin authentication with role-based access.
+- Product and category management.
+- Shopping cart and checkout with Cash on Delivery.
+- Order management and status tracking.
+- Admin dashboard for managing the store.
 
-### 📊 GitHub Statistics
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muhammadyasir77&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadyasir77&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muhammadyasir77)
-[![Linkedin](https://img.shields.io/badge/Linkedin-181717?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadyasir-dev/)
-<!-- Add your LinkedIn profile URL here -->
+\<p>   \<a href="[https://shopsphere-frontend-six-mu.vercel.app](https://shopsphere-frontend-six-mu.vercel.app)">     \<img src="[https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Muhammadyasir77/ShopSphere](https://github.com/Muhammadyasir77/ShopSphere)">     \<img src="[https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-⭐ Thanks for visiting my profile
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Muhammadyasir77&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Muhammadyasir77\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadyasir77&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadyasir77\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Muhammadyasir77&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Muhammadyasir77\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/Muhammadyasir77](https://github.com/Muhammadyasir77)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/muhammadyasir-dev/](https://www.linkedin.com/in/muhammadyasir-dev/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   💬 Always open to learning, collaboration, and interesting development projects. \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=100\&section=footer)" width="100%" /> \</p>
+
+Thanks for visiting my profile
